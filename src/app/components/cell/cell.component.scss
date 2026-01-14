@@ -1,0 +1,52 @@
+.cell {
+  width: var(--cell-size);
+  height: var(--cell-size);
+  border: none;
+  padding: 0;
+  margin: 0;
+  font-size: var(--cell-font-size);
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-cell-hidden);
+  border-style: solid;
+  border-width: 3px;
+  border-color: var(--color-border-light) var(--color-border-dark) var(--color-border-dark) var(--color-border-light);
+  box-sizing: border-box;
+  user-select: none;
+
+  &:active:not(.cell--revealed) {
+    border-color: var(--color-border-dark);
+    border-width: 1px;
+  }
+
+  &--revealed {
+    background-color: var(--color-cell-revealed);
+    border: 1px solid var(--color-border-dark);
+    cursor: default;
+  }
+
+  &--mine {
+    background-color: var(--color-mine-bg);
+  }
+
+  &__number {
+    &--1 { color: var(--color-num-1); }
+    &--2 { color: var(--color-num-2); }
+    &--3 { color: var(--color-num-3); }
+    &--4 { color: var(--color-num-4); }
+    &--5 { color: var(--color-num-5); }
+    &--6 { color: var(--color-num-6); }
+    &--7 { color: var(--color-num-7); }
+    &--8 { color: var(--color-num-8); }
+  }
+
+  &__mine,
+  &__flag {
+    font-size: calc(var(--cell-size) * 0.6);
+    line-height: 1;
+  }
+}
+

@@ -1,0 +1,65 @@
+/* CSS Variables - Minesweeper Classic Theme */
+:root {
+  /* Base colors */
+  --color-bg: #c0c0c0;
+  --color-body-bg: #1a1a2e;
+  
+  /* Cell colors */
+  --color-cell-hidden: #c0c0c0;
+  --color-cell-revealed: #bdbdbd;
+  --color-mine-bg: #ff0000;
+  
+  /* Border colors for 3D effect */
+  --color-border-light: #ffffff;
+  --color-border-dark: #808080;
+  
+  /* Number colors (classic Minesweeper) */
+  --color-num-1: #0000ff;
+  --color-num-2: #008000;
+  --color-num-3: #ff0000;
+  --color-num-4: #000080;
+  --color-num-5: #800000;
+  --color-num-6: #008080;
+  --color-num-7: #000000;
+  --color-num-8: #808080;
+  
+  /* Display colors (timer/counter) */
+  --color-display-bg: #000000;
+  --color-display-text: #ff0000;
+  
+  /* Title color */
+  --color-title: #ffffff;
+  
+  /* Cell sizing */
+  --cell-size: 30px;
+  --cell-font-size: 16px;
+}
+
+/* Global Reset & Base Styles */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-body-bg);
+  background-image: 
+    radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(255, 119, 115, 0.2) 0%, transparent 50%);
+  min-height: 100vh;
+}
+
+/* Prevent text selection on game elements */
+button {
+  -webkit-tap-highlight-color: transparent;
+}

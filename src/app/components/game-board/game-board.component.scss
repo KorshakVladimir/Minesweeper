@@ -1,0 +1,15 @@
+.board {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg);
+  border-style: solid;
+  border-width: 3px;
+  border-color: var(--color-border-dark) var(--color-border-light) var(--color-border-light) var(--color-border-dark);
+  padding: 0;
+
+  &__row {
+    display: flex;
+    flex-direction: row;
+  }
+}
+

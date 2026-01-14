@@ -1,0 +1,46 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background-color: var(--color-bg);
+  border-style: solid;
+  border-width: 3px;
+  border-color: var(--color-border-dark) var(--color-border-light) var(--color-border-light) var(--color-border-dark);
+  margin-bottom: 8px;
+
+  &__counter,
+  &__timer {
+    font-family: 'Courier New', monospace;
+    font-size: 28px;
+    font-weight: bold;
+    background-color: var(--color-display-bg);
+    color: var(--color-display-text);
+    padding: 4px 8px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: var(--color-border-dark) var(--color-border-light) var(--color-border-light) var(--color-border-dark);
+    min-width: 60px;
+    text-align: center;
+  }
+
+  &__reset-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+    cursor: pointer;
+    border-style: solid;
+    border-width: 3px;
+    border-color: var(--color-border-light) var(--color-border-dark) var(--color-border-dark) var(--color-border-light);
+    background-color: var(--color-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+
+    &:active {
+      border-color: var(--color-border-dark) var(--color-border-light) var(--color-border-light) var(--color-border-dark);
+    }
+  }
+}
+
